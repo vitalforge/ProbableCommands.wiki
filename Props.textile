@@ -1,0 +1,13 @@
+```yaml
+# Example
+commands:
+- group-name(r=2,true;op=true) # Run twice with a random, repeatable command, on behalf of the console
+  - 0.75: command1
+  - 0.25: command2
+
+
+```
+
+|Title |Alias   |Args                                                           |
+|r     |repeat  |1: Count of executable lines 2: true/false - enable repetitions|
+|op    |console |1: true/false |
