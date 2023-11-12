@@ -17,6 +17,7 @@
 
 ```
 
-|Title |Alias   |Args                                                           |
-|r     |repeat  |1: Count of executable lines 2: true/false - enable repetitions|
-|op    |console |1: true/false |
+|Title  |Arg type|Description|
+|values |list    ||
+|0.0    |string  ||
+|with   |list    ||
