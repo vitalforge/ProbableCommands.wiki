@@ -1,11 +1,9 @@
-# [Home](./)
-# [Exstensions List]()
+> [Home](./)  
+> [Exstensions List]()  
 
----
-
-# Development
-## [New v2.0](./v2.0)
-## [Exstensions Development]()
+> Development:
+> > [New v2.0](./v2.0)  
+> > [Exstensions Development]()
 
 ---
 
