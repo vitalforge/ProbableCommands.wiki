@@ -1,4 +1,4 @@
-# [Home](./home)
+# [Home](./)
 # [New v2.0](./v2.0)
 # [Issue](https://github.com/vitalforge/ProbableCommands/issues)
 
