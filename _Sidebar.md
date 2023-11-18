@@ -1,3 +1,6 @@
+Support for v1.0 has been discontinued.
+[More info](./info)
+
 > [Home](./)  
 > [Exstensions List]()  
 ---
