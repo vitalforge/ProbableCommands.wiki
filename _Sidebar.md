@@ -1,3 +1,4 @@
-# [Home](1)
+# [Home](home)
+# [Issue](https://github.com/vitalforge/ProbableCommands/issues)
 
 Have a good day!
