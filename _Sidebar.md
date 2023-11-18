@@ -1,5 +1,5 @@
 Support for v1.0 has been discontinued.
-[More info](./info)
+[More info](./v2.0)
 
 > [Home](./)  
 > [Exstensions List]()  
