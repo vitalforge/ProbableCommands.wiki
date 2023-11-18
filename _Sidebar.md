@@ -1,10 +1,11 @@
 > [Home](./)  
 > [Exstensions List]()  
-
-> Development:
-> > [New v2.0](./v2.0)  
-> > [Exstensions Development]()
-
 ---
+> **For Users:**
+> > [Commands]()
+---
+> **For Developers:**
+> > [New v2.0](./v2.0)  
+> > [Exstensions]()
 
 _Have a good day!_
